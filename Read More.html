@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NGO Read More</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .read-more {
+            background: #fff;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h1, h2 {
+            color: #333;
+        }
+        p {
+            color: #666;
+        }
+        .read-more button {
+            background-color: #5cb85c;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            font-size: 16px;
+            margin: 10px 2px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        .read-more button:hover {
+            background-color: #4cae4c;
+        }
+        .more-content {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="read-more">
+            <h1>Our Mission</h1>
+            <p>At [Panha Ngo], our mission is to bring lasting change to communities through sustainable development and empowerment programs.</p>
+            <button onclick="toggleContent('mission')">Read More</button>
+            <div id="mission" class="more-content">
+                <p>We focus on a variety of initiatives including education, healthcare, and economic development to ensure that every individual has the opportunity to thrive. Our programs are designed to be inclusive and cater to the unique needs of the communities we serve.</p>
+            </div>
+        </div>
+
+        <div class="read-more">
+            <h2>Our Vision</h2>
+            <p>We envision a world where every person has the resources and opportunities to achieve their full potential.</p>
+            <button onclick="toggleContent('vision')">Read More</button>
+            <div id="vision" class="more-content">
+                <p>Through our dedicated efforts, we strive to create a society where equality, justice, and dignity are the norms. We believe that by working together, we can build a brighter and more equitable future for all.</p>
+            </div>
+        </div>
+
+        <div class="read-more">
+            <h2>Our Impact</h2>
+            <p>Since our inception, [Pahna Ngo] has positively impacted the lives of thousands of individuals across various regions.</p>
+            <button onclick="toggleContent('impact')">Read More</button>
+            <div id="impact" class="more-content">
+                <p>Our impact can be seen in the improved educational outcomes, better health standards, and increased economic opportunities within the communities we serve. We measure our success by the smiles on the faces of those we help and the stories of transformation we hear every day.</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function toggleContent(id) {
+            var content = document.getElementById(id);
+            if (content.style.display === "none" || content.style.display === "") {
+                content.style.display = "block";
+            } else {
+                content.style.display = "none";
+            }
+        }
+    </script>
+</body>
+</html>
